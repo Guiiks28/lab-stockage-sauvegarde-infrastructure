@@ -1,4 +1,4 @@
-# LAB — Infrastructure de stockage et stratégie de sauvegarde
+# LAB - Infrastructure de stockage et stratégie de sauvegarde
 
 ## Présentation
 
