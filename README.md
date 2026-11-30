@@ -80,17 +80,20 @@ Les manipulations s'articulent autour de trois solutions :
 - Vérification d'intégrité.
 - PRA / PCA, RPO / RTO et stratégie 3-2-1.
 
-## Documentation et preuves techniques
+## Ateliers documentés
 
-Les sous-dossiers contiennent les configurations, les manipulations et les captures d'écran associées à chaque environnement.
+| Atelier | Contenu |
+|---|---|
+| [TrueNAS SCALE](truenas/README.md) | Stockage ZFS, datasets, partages SMB/NFS, snapshots |
+| [Veeam Backup & Replication](veeam/README.md) | Dépôts SMB/NFS, jobs de sauvegarde, restauration de fichiers |
+| [Proxmox Backup Server](proxmox-backup-server/README.md) | Datastore, intégration Proxmox VE, sauvegarde et restauration |
 
-- [TrueNAS SCALE](./truenas/)
-- [Veeam Backup & Replication](./veeam/)
-- [Proxmox Backup Server](./proxmox-backup-server/)
-- [Concepts de stockage et de sauvegarde](./docs/)
+## Compétences abordées
 
----
-
-**Formation :** Administration d'Infrastructures Sécurisées (AIS)  
-**Type :** Travaux pratiques et laboratoire pédagogique  
-**Thématique :** Stockage, sauvegarde et continuité de service
+- Administration de solutions de stockage réseau
+- Gestion du stockage ZFS
+- Protocoles SMB, NFS et découverte d'iSCSI
+- Configuration de solutions de sauvegarde
+- Gestion des jobs et de la rétention
+- Restauration de fichiers, machines virtuelles et conteneurs
+- Continuité et protection des données
