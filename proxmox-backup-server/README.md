@@ -51,13 +51,13 @@ Découverte des mécanismes de vérification des sauvegardes et des possibilité
 - Vérification des sauvegardes disponibles.
 - Consultation des options de restauration.
 - Restauration d'un conteneur.
-- Contrôle de l'opération de restauration d'une machine virtuelle.
+- Sauvegarde d'une machine virtuelle et contrôle de sa présence dans le datastore.
 
 ![Vérification et options de restauration](05-backup-verification-and-restore-options.png)
 
 ![Restauration d'un conteneur](06-container-restore.png)
 
-![Contrôle de restauration d'une VM](07-virtual-machine-restore-check.png)
+![Contrôle de la sauvegarde d'une VM dans le datastore](07-virtual-machine-backup-check.png)
 
 ## 4. Compétences travaillées
 
